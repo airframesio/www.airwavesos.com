@@ -18,7 +18,6 @@ export default function About() {
           name="description"
           content="Learn about Airwaves OS, its mission, and the vision for radio software that just works."
         />
-        <link rel="icon" href="/airwaves.png" />
       </Head>
 
       <SiteNav />

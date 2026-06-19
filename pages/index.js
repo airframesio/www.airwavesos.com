@@ -225,7 +225,6 @@ export default function Home() {
           name="description"
           content="Airwaves OS turns a Raspberry Pi and a software-defined radio into a complete aviation and maritime listening station. Decode ACARS, VDL-2, HFDL, SATCOM, Iridium and AIS out of the box."
         />
-        <link rel="icon" href="/airwaves.png" />
         <meta property="og:title" content="Airwaves OS — The sky is talking." />
         <meta
           property="og:description"
