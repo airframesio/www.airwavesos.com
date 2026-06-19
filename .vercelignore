@@ -1,0 +1,6 @@
+.next
+out
+node_modules
+_legacy
+.netlify
+.DS_Store
