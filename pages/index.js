@@ -150,7 +150,7 @@ const PLATFORMS = [
     n: '01',
     name: 'Raspberry Pi',
     desc: 'Write the Rpi4b image to a microSD card, plug in your SDR and power on.',
-    tags: ['Pi 3 / 4 / 5', 'optimized', 'headless'],
+    tags: ['Pi 3 / 4', 'optimized', 'headless'],
   },
   {
     n: '02',
