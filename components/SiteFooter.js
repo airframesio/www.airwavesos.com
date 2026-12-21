@@ -25,7 +25,8 @@ export default function SiteFooter() {
           <a href="/#signals" onClick={track('signals')}>Signals</a>
           <a href="/#toolkit" onClick={track('toolkit')}>Toolkit</a>
           <a href="/#hardware" onClick={track('hardware')}>Hardware</a>
-          <a href="/#involved" onClick={track('releases')}>Releases</a>
+          <a href="https://flasher.airwavesos.com/" target="_blank" rel="noopener noreferrer" onClick={track('flasher', 'outbound_link')}>Airwaves Flasher</a>
+          <a href="https://github.com/airframesio/airwaves-os/releases" target="_blank" rel="noopener noreferrer" onClick={track('releases', 'outbound_link')}>Releases</a>
         </nav>
 
         <nav className="footer__col" aria-label="Resources">

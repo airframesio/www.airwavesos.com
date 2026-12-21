@@ -149,8 +149,8 @@ const PLATFORMS = [
   {
     n: '01',
     name: 'Raspberry Pi',
-    desc: 'Flash a card, plug in your SDR, power on. Every Pi model, tuned for low power and 24/7 duty.',
-    tags: ['all Pi models', 'optimized', 'headless'],
+    desc: 'Write the Rpi4b image to a microSD card, plug in your SDR and power on.',
+    tags: ['Pi 3 / 4', 'optimized', 'headless'],
   },
   {
     n: '02',
@@ -254,9 +254,18 @@ export default function Home() {
               ACARS, VDL-2, HFDL, ADS-B, satellite and ship traffic — out of the box.
             </p>
             <div className="hero__cta">
+              <a
+                className="btn btn--primary"
+                href="https://flasher.airwavesos.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={ga('flasher_click', 'outbound_link', 'hero')}
+              >
+                Airwaves Flasher <span className="btn__arrow" aria-hidden="true">↗</span>
+              </a>
               <button
                 type="button"
-                className="btn btn--primary"
+                className="btn btn--ghost"
                 onClick={() => openEarlyAccess('hero')}
               >
                 Request early access <span className="btn__arrow">→</span>
