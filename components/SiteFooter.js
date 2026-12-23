@@ -31,10 +31,11 @@ export default function SiteFooter() {
 
         <nav className="footer__col" aria-label="Resources">
           <h4 className="mono">Resources</h4>
+          <Link href="/guides">Practical guides</Link>
           <a href="https://airframes.io" target="_blank" rel="noopener noreferrer" onClick={track('airframes', 'outbound_link')}>Airframes</a>
           <a href="https://github.com/airframesio" target="_blank" rel="noopener noreferrer" onClick={track('github', 'outbound_link')}>GitHub</a>
           <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer" onClick={track('license', 'outbound_link')}>License (GPLv3)</a>
-          <a href="/#involved" onClick={track('early_access')}>Early access</a>
+          <Link href="/guides/install" onClick={track('install_guide')}>Get started</Link>
         </nav>
 
         <nav className="footer__col" aria-label="Connect">

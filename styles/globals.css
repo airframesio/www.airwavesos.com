@@ -2223,3 +2223,18 @@ html[data-theme='light'] .involved__sponsorCard img {
     animation: none;
   }
 }
+
+/* Searchable, server-rendered product guides. */
+.discovery-guide { max-width: 880px; padding-top: 9rem; padding-bottom: 6rem; line-height: 1.7; }
+.discovery-guide h1 { font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.1; margin: 1.2rem 0; letter-spacing: -.03em; }
+.discovery-guide h2 { font-size: 1.45rem; line-height: 1.25; margin: 2rem 0 .7rem; }
+.discovery-guide p { margin: .65rem 0; }
+.discovery-guide a { text-decoration: underline; text-underline-offset: 3px; color: inherit; }
+.discovery-guide nav { font-size: .9rem; color: var(--muted); }
+.discovery-intro { font-size: 1.16rem; }
+.discovery-guide ul { padding-left: 1.4rem; }
+.discovery-guide-list { display: grid; gap: 1.1rem; }
+
+/* Keep all navigation links reachable on short landscape screens. */
+.menu { overflow-y: auto; align-items: flex-start; padding-top: max(88px, env(safe-area-inset-top)); padding-bottom: 24px; }
+.menu__inner { margin-block: auto; }

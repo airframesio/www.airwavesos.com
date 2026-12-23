@@ -1,8 +1,6 @@
-import Head from 'next/head';
 import SiteNav from '../components/SiteNav';
 import SiteFooter from '../components/SiteFooter';
 import { useReveal, useParallax } from '../lib/useFx';
-import { openEarlyAccess } from '../lib/earlyAccess';
 import { event } from '../lib/gtag';
 
 export default function About() {
@@ -12,14 +10,6 @@ export default function About() {
 
   return (
     <>
-      <Head>
-        <title>About — Airwaves OS</title>
-        <meta
-          name="description"
-          content="Learn about Airwaves OS, its mission, and the vision for radio software that just works."
-        />
-      </Head>
-
       <SiteNav />
 
       <main className="about">
@@ -101,13 +91,9 @@ export default function About() {
               researchers and curious minds. Join us.
             </p>
             <div className="hero__cta">
-              <button
-                type="button"
-                className="btn btn--primary"
-                onClick={() => openEarlyAccess('about_page')}
-              >
-                Get early access <span className="btn__arrow">→</span>
-              </button>
+              <a className="btn btn--primary" href="/guides/install">
+                Get started <span className="btn__arrow">→</span>
+              </a>
               <a
                 className="btn btn--ghost"
                 href="https://github.com/airframesio"

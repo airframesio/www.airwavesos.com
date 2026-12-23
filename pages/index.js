@@ -1,11 +1,9 @@
-import Head from 'next/head';
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
 import SiteNav from '../components/SiteNav';
 import SiteFooter from '../components/SiteFooter';
 import Ticker from '../components/Ticker';
 import { useReveal, useParallax } from '../lib/useFx';
-import { openEarlyAccess } from '../lib/earlyAccess';
 import { event } from '../lib/gtag';
 
 const HeroScene = dynamic(() => import('../components/HeroScene'), { ssr: false });
@@ -155,14 +153,14 @@ const PLATFORMS = [
   {
     n: '02',
     name: 'Single-board computers',
-    desc: 'Broad SBC support beyond the Pi — pick the board you already own and put it on the roof.',
-    tags: ['wide hardware support', 'flexible deploys', 'per-arch builds'],
+    desc: 'Check the current release images for supported Rock 5B and Orange Pi 5 boards.',
+    tags: ['Rock 5B', 'Orange Pi 5', 'board-specific images'],
   },
   {
     n: '03',
     name: 'Laptops & desktops',
-    desc: 'A full desktop experience for portable DXpeditions or a permanent listening post by the window.',
-    tags: ['portable', 'high performance', 'full desktop'],
+    desc: 'Use the x86-64 UEFI image on compatible PCs for a portable or permanent listening station.',
+    tags: ['x86-64', 'UEFI', 'check compatibility'],
   },
 ];
 
@@ -219,20 +217,6 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        <title>Airwaves OS — The sky is talking. Start listening.</title>
-        <meta
-          name="description"
-          content="Airwaves OS turns a Raspberry Pi and a software-defined radio into a complete aviation and maritime listening station. Decode ACARS, VDL-2, HFDL, SATCOM, Iridium and AIS out of the box."
-        />
-        <meta property="og:title" content="Airwaves OS — The sky is talking." />
-        <meta
-          property="og:description"
-          content="An operating system for the airwaves. Flash it, plug in an SDR, and decode the conversations of aircraft and ships."
-        />
-        <meta property="og:image" content="/airwaves-og.png" />
-      </Head>
-
       <SiteNav />
 
       <main id="top">
@@ -263,13 +247,9 @@ export default function Home() {
               >
                 Airwaves Flasher <span className="btn__arrow" aria-hidden="true">↗</span>
               </a>
-              <button
-                type="button"
-                className="btn btn--ghost"
-                onClick={() => openEarlyAccess('hero')}
-              >
-                Request early access <span className="btn__arrow">→</span>
-              </button>
+              <a className="btn btn--ghost" href="/guides/install">
+                Get started <span className="btn__arrow">→</span>
+              </a>
               <a
                 className="btn btn--ghost"
                 href="https://github.com/airframesio"
@@ -518,18 +498,14 @@ export default function Home() {
               to <em>work</em>
             </h2>
             <p className="involved__lede" data-reveal style={{ '--d': '160ms' }}>
-              Airwaves OS is free and open source, in active development. Get on the
-              early-access list, follow along on GitHub, and help shape radio software
+              Airwaves OS is free and open source, in active development. Download the
+              latest published image, follow along on GitHub, and help shape radio software
               that just works.
             </p>
             <div className="hero__cta" data-reveal style={{ '--d': '240ms' }}>
-              <button
-                type="button"
-                className="btn btn--primary"
-                onClick={() => openEarlyAccess('footer_cta')}
-              >
-                Request early access <span className="btn__arrow">→</span>
-              </button>
+              <a className="btn btn--primary" href="/guides/install">
+                Get started <span className="btn__arrow">→</span>
+              </a>
               <a
                 className="btn btn--ghost"
                 href="https://github.com/airframesio"
@@ -550,7 +526,7 @@ export default function Home() {
               >
                 GPLv3
               </a>{' '}
-              · downloadable releases coming soon
+              · <a href="https://github.com/airframesio/airwaves-os/releases/latest">downloadable releases</a>
             </p>
 
             <div className="involved__sponsor" data-reveal style={{ '--d': '400ms' }}>

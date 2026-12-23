@@ -1,0 +1,161 @@
+{
+  "index": {
+    "title": "Airwaves OS guides",
+    "description": "Choose a supported image, set up an SDR station, and find installation and feeding documentation.",
+    "sections": []
+  },
+  "install": {
+    "title": "Install Airwaves OS",
+    "description": "Find the published image for your board, flash and verify it, and configure your first radio station.",
+    "sections": [
+      {
+        "question": "Where do I get Airwaves OS?",
+        "answer": "Airwaves OS publishes images and release manifests in its source repository. Pick the image for your specific device and release channel. Airwaves Flasher presents published catalog entries and permits a compatible local image.",
+        "links": [
+          [
+            "Published Airwaves OS releases",
+            "https://github.com/airframesio/airwaves-os/releases"
+          ],
+          [
+            "Airwaves Flasher",
+            "https://flasher.airwavesos.com/"
+          ]
+        ]
+      },
+      {
+        "question": "How do I get started?",
+        "answer": "Back up the target SD card or USB drive, select the board image, check the download and verify the write with Airwaves Flasher. Boot your supported board, open the device web dashboard and configure the station and radio. A matching image write does not guarantee hardware boot compatibility.",
+        "links": [
+          [
+            "Getting started documentation",
+            "https://github.com/airframesio/airwaves-os/blob/main/docs/GETTING_STARTED.md"
+          ]
+        ]
+      },
+      {
+        "question": "What should I do if the device will not boot?",
+        "answer": "Verify the precise board variant, image and power source. Check first-boot discovery and network settings using the troubleshooting guide. Do not flash random images or erase a drive without confirming it is the intended target.",
+        "links": [
+          [
+            "Troubleshooting",
+            "https://github.com/airframesio/airwaves-os/blob/main/docs/TROUBLESHOOTING.md"
+          ]
+        ]
+      }
+    ]
+  },
+  "hardware": {
+    "title": "Airwaves OS supported hardware",
+    "description": "Understand tested board images and SDR compatibility before choosing an Airwaves OS installation.",
+    "sections": [
+      {
+        "question": "Which boards are actively tested?",
+        "answer": "The project README lists 64-bit Raspberry Pi 3 and Pi 4 using the rpi4b image, Rock 5B, Orange Pi 5 and x86 UEFI mini PCs or servers. Check the current releases and board-specific instructions before selecting an image; the release catalog is authoritative for available builds.",
+        "links": [
+          [
+            "Hardware and current release information",
+            "https://github.com/airframesio/airwaves-os#supported-hardware"
+          ]
+        ]
+      },
+      {
+        "question": "Can I use the Raspberry Pi 4 image on Raspberry Pi 5?",
+        "answer": "No. The published rpi4b target uses the bcm2711 kernel and the project explicitly excludes Pi 5, Pi 500 and CM5 from that image. Consult the supported-device instructions and select only an image intended for the actual hardware.",
+        "links": [
+          [
+            "Airwaves OS network boot support",
+            "https://github.com/airframesio/airwaves-os/blob/main/docs/NETBOOT.md"
+          ]
+        ]
+      },
+      {
+        "question": "Which radios can I connect?",
+        "answer": "Airwaves OS includes driver support and udev rules for common RTL-SDR devices, Airspy models, HackRF One, SDRplay RSP, FlightAware Pro Stick and Funcube models. The decoder and signal determine which radio, antenna and frequency range are appropriate.",
+        "links": [
+          [
+            "xng radio and hardware compatibility",
+            "https://xng.airframes.io/hardware/"
+          ]
+        ]
+      }
+    ]
+  },
+  "decoders-and-feeding": {
+    "title": "SDR decoders and feeding with Airwaves OS",
+    "description": "Understand the app catalog, software-defined radios, and how to configure supported data feeds.",
+    "sections": [
+      {
+        "question": "What is Airwaves OS?",
+        "answer": "Airwaves OS is an Armbian-based operating system for radio receivers. A minimal host provides system drivers, networking and container infrastructure; decoder and feeder applications run as containers and are managed through the device dashboard.",
+        "links": [
+          [
+            "Project source and documentation",
+            "https://github.com/airframesio/airwaves-os"
+          ]
+        ]
+      },
+      {
+        "question": "How do I receive aviation or marine signals?",
+        "answer": "Install an available decoder app from the catalog and assign a compatible SDR and antenna. xng is a multi-mode decoder for aviation and maritime signals. Select supported modes and outputs according to the device and decoder documentation.",
+        "links": [
+          [
+            "xng documentation",
+            "https://xng.airframes.io/docs/"
+          ],
+          [
+            "Airframes Installer",
+            "https://install.airframes.sh/"
+          ]
+        ]
+      },
+      {
+        "question": "Can I contribute to different ADS-B networks?",
+        "answer": "Airwaves OS provides a catalog of decoder and feeder applications. Check the current catalog and configuration for each network, including the account or feeder identity required by that network. The ADSB.world directory helps compare available networks and includes Airwaves OS setup guides.",
+        "links": [
+          [
+            "ADSB.world network directory",
+            "https://adsb.world/networks/"
+          ],
+          [
+            "Airframes flight tracking",
+            "https://app.airframes.io/"
+          ]
+        ]
+      }
+    ]
+  },
+  "updates-and-recovery": {
+    "title": "Airwaves OS updates and recovery",
+    "description": "Choose update channels, locate release manifests, and recover a radio station using official documentation.",
+    "sections": [
+      {
+        "question": "How do Airwaves OS update channels work?",
+        "answer": "The project publishes release manifests and documents its system updater. Choose an update channel according to your reliability needs. Before updating a station, read release notes, check available storage and preserve important configuration.",
+        "links": [
+          [
+            "Updates documentation",
+            "https://github.com/airframesio/airwaves-os/blob/main/docs/UPDATES.md"
+          ],
+          [
+            "Published releases",
+            "https://github.com/airframesio/airwaves-os/releases"
+          ]
+        ]
+      },
+      {
+        "question": "How do I recover a station after a failed image or boot?",
+        "answer": "Use the troubleshooting and deployment documentation for board support, discovery, SDR availability and container problems. If reinstalling is necessary, back up your configuration first, verify a supported image, and use the Flasher recovery workflow for the intended target drive.",
+        "links": [
+          [
+            "Troubleshooting",
+            "https://github.com/airframesio/airwaves-os/blob/main/docs/TROUBLESHOOTING.md"
+          ],
+          [
+            "Airwaves Flasher",
+            "https://flasher.airwavesos.com/"
+          ]
+        ]
+      }
+    ]
+  }
+}
