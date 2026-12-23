@@ -1,5 +1,6 @@
 import '../styles/globals.css';
 import Head from 'next/head';
+import DiscoveryHead from '../components/DiscoveryHead';
 import Script from 'next/script';
 import { useEffect } from 'react';
 import { useRouter } from 'next/router';
@@ -22,6 +23,7 @@ export default function MyApp({ Component, pageProps }) {
 
   return (
     <>
+      <DiscoveryHead path={router.pathname} />
       <Head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#070a10" />

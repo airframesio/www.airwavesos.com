@@ -1,0 +1,64 @@
+{
+  "name": "Airwaves OS",
+  "origin": "https://airwavesos.com",
+  "trailingSlash": false,
+  "accent": "#f2a852",
+  "icon": "airwaves.png",
+  "productType": "SoftwareSourceCode",
+  "source": "https://github.com/airframesio/airwaves-os",
+  "pages": {
+    "/": {
+      "title": "Airwaves OS — open-source radio and SDR operating system",
+      "headline": "Radio software that works",
+      "description": "Airwaves OS is an Armbian-based operating system for aviation and maritime radio stations, with decoder and feeder apps, published board images and a device dashboard.",
+      "deck": "Open-source radio OS",
+      "kind": "Product"
+    },
+    "/about": {
+      "title": "About Airwaves OS | Airframes",
+      "headline": "About Airwaves OS",
+      "description": "Learn about Airwaves OS, its open-source radio software mission and the Airframes ecosystem.",
+      "deck": "The Airwaves OS project",
+      "kind": "About"
+    },
+    "/guides": {
+      "title": "Airwaves OS guides | Airwaves OS",
+      "headline": "Airwaves OS guides",
+      "description": "Choose a supported image, set up an SDR station, and find installation and feeding documentation.",
+      "deck": "Setup and radio station guidance",
+      "kind": "Guide"
+    },
+    "/guides/install": {
+      "title": "Install Airwaves OS | Airwaves OS",
+      "headline": "Install Airwaves OS",
+      "description": "Find the published image for your board, flash and verify it, and configure your first radio station.",
+      "deck": "Setup and radio station guidance",
+      "kind": "Guide",
+      "parent": "/guides"
+    },
+    "/guides/hardware": {
+      "title": "Airwaves OS supported hardware | Airwaves OS",
+      "headline": "Airwaves OS supported hardware",
+      "description": "Understand tested board images and SDR compatibility before choosing an Airwaves OS installation.",
+      "deck": "Setup and radio station guidance",
+      "kind": "Guide",
+      "parent": "/guides"
+    },
+    "/guides/decoders-and-feeding": {
+      "title": "SDR decoders and feeding with Airwaves OS | Airwaves OS",
+      "headline": "SDR decoders and feeding with Airwaves OS",
+      "description": "Understand the app catalog, software-defined radios, and how to configure supported data feeds.",
+      "deck": "Setup and radio station guidance",
+      "kind": "Guide",
+      "parent": "/guides"
+    },
+    "/guides/updates-and-recovery": {
+      "title": "Airwaves OS updates and recovery | Airwaves OS",
+      "headline": "Airwaves OS updates and recovery",
+      "description": "Choose update channels, locate release manifests, and recover a radio station using official documentation.",
+      "deck": "Setup and radio station guidance",
+      "kind": "Guide",
+      "parent": "/guides"
+    }
+  }
+}

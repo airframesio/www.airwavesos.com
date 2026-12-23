@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/router';
 import { useScrollFrequency, useUtcClock, useTheme } from '../lib/useFx';
-import { openEarlyAccess } from '../lib/earlyAccess';
 import { event } from '../lib/gtag';
 
 const LINKS = [
@@ -11,6 +10,7 @@ const LINKS = [
   ['#toolkit', 'Toolkit'],
   ['#network', 'Network'],
   ['#hardware', 'Hardware'],
+  ['/guides', 'Guides'],
   ['/about', 'About'],
 ];
 
@@ -158,13 +158,9 @@ export default function SiteNav() {
           >
             <ThemeIcon />
           </button>
-          <button
-            type="button"
-            className="btn btn--small"
-            onClick={() => openEarlyAccess('nav')}
-          >
-            Early access
-          </button>
+          <a className="btn btn--small" href="/guides/install">
+                Get started
+          </a>
         </div>
 
         <button
