@@ -2236,4 +2236,5 @@ html[data-theme='light'] .involved__sponsorCard img {
 .discovery-guide-list { display: grid; gap: 1.1rem; }
 
 /* Keep all navigation links reachable on short landscape screens. */
-.menu { overflow-y: auto; justify-content: safe center; padding-top: max(88px, env(safe-area-inset-top)); padding-bottom: 24px; }
+.menu { overflow-y: auto; align-items: flex-start; padding-top: max(88px, env(safe-area-inset-top)); padding-bottom: 24px; }
+.menu__inner { margin-block: auto; }
